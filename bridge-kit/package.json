@@ -1,0 +1,29 @@
+{
+  "name": "bridge-kit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "fast:viem": "npx tsx src/fast-viem.ts",
+    "fast:ethers": "npx tsx src/fast-ethers.ts",
+    "solana-to-evm": "npx tsx src/solana-to-evm.ts",
+    "circle-wallet": "npx tsx src/circle-wallet.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@circle-fin/adapter-circle-wallets": "^1.0.0",
+    "@circle-fin/adapter-ethers-v6": "^1.1.1",
+    "@circle-fin/adapter-solana": "^1.1.2",
+    "@circle-fin/adapter-viem-v2": "^1.1.0",
+    "@circle-fin/bridge-kit": "^1.1.1",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "viem": "^2.42.0"
+  }
+}

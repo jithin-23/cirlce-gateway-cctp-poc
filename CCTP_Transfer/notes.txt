@@ -1,0 +1,6 @@
+Git cloned
+https://github.com/thirdweb-example/thirdweb-circle-cctp.git
+
+set .env
+
+npm run dev

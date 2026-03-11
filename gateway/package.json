@@ -1,0 +1,37 @@
+{
+  "name": "gateway",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deposit": "tsx --env-file=.env src/deposit.ts",
+    "deposit-with-authorization": "tsx --env-file=.env src/deposit-with-authorization.ts",
+    "transfer-from-evm": "tsx --env-file=.env src/transfer-from-evm.ts",
+    "balances": "tsx --env-file=.env src/balances.ts",
+    "transfer-from-sol": "tsx --env-file=.env src/transfer-from-sol.ts",
+    "split:step1": "tsx --env-file=.env src/split-transfer-flow/step1-transfer-api.ts",
+    "split:step2": "tsx --env-file=.env src/split-transfer-flow/step2-gateway-mint.ts",
+    "split:balances": "tsx --env-file=.env src/split-transfer-flow/check-balances.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.32.1",
+    "@solana/buffer-layout": "^4.0.1",
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^6.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "viem": "^2.45.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.0"
+  },
+  "overrides": {
+    "bigint-buffer": "npm:@trufflesuite/bigint-buffer@1.1.10"
+  }
+}
